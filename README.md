@@ -1,4 +1,4 @@
-# qseal.market ($QSEAL)
+# Qseal Market ($QSEAL)
 
 > **Launch coins that survive Q-day.**
 > Hash-based post-quantum attestations for pump.fun launches on Solana — WOTS one-time keys, XMSS Merkle identities, vault-locked treasuries, and verifiable on-chain anchors.
@@ -6,7 +6,7 @@
 ---
 
 ## Brand Identity & Spec
-- **Name**: qseal.market
+- **Name**: Qseal Market
 - **Ticker**: `$QSEAL`
 - **Network / Launchpad**: Solana / pump.fun
 - **X (Twitter)**: `https://x.com/qsealmarket`

@@ -1,7 +1,7 @@
 {
   "name": "qseal",
   "version": "1.0.0",
-  "description": "qseal.market ($QSEAL) — Launch coins on pump.fun with hash-based, post-quantum attestations. WOTS one-time keys, Merkle identities, on-chain anchors.",
+  "description": "Qseal Market ($QSEAL) — Launch coins on pump.fun with hash-based, post-quantum attestations. WOTS one-time keys, Merkle identities, on-chain anchors.",
   "main": "index.html",
   "scripts": {
     "start": "npx serve ."
